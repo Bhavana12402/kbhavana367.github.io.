@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bhavana Krishnan — Mendix Developer & AI Agent Engineer</title>
+<meta name="description" content="Mendix developer with 2 years of experience building low-code apps, AI agents, MCP servers and RAG systems. Deployed on Azure DevOps + Kubernetes.">
+<meta property="og:title" content="Bhavana Krishnan — Mendix Developer & AI Agent Engineer">
+<meta property="og:description" content="Ask my AI assistant anything about my skills, projects and experience.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d12'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Arial' font-weight='700' text-anchor='middle' fill='%235eead4'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0d12;--panel:#12151d;--panel2:#171b26;--line:#232838;--text:#e8ebf3;--muted:#8d95ab;--accent:#5eead4;--accent2:#818cf8;--r:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(600px 400px at 85% -5%,rgba(129,140,248,.18),transparent),radial-gradient(500px 400px at 0% 20%,rgba(94,234,212,.10),transparent);pointer-events:none;z-index:0}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.15}
+nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rgba(11,13,18,.7);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:'Space Grotesk';font-weight:700;font-size:20px}.logo span{color:var(--accent)}
+nav ul{display:flex;gap:26px;list-style:none;font-size:14px;color:var(--muted)}
+nav ul a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;font-size:14px;border:1px solid var(--line);cursor:pointer;transition:.2s;background:transparent;color:var(--text);font-family:inherit}
+.btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#07090d;border:0}
+.btn:hover{transform:translateY(-2px);border-color:var(--accent)}
+.hero{padding:110px 0 80px}
+.tag{display:inline-flex;gap:8px;align-items:center;font-family:'JetBrains Mono';font-size:12px;color:var(--accent);border:1px solid rgba(94,234,212,.3);padding:6px 14px;border-radius:999px;background:rgba(94,234,212,.06)}
+.dot{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 10px #4ade80;animation:p 2s infinite}
+@keyframes p{50%{opacity:.4}}
+.hero h1{font-size:clamp(40px,7vw,76px);margin:24px 0 20px;letter-spacing:-.03em}
+.grad{background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:620px;color:var(--muted);font-size:18px}
+.cta{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:64px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.stat b{font:700 34px 'Space Grotesk';display:block}.stat span{color:var(--muted);font-size:13px}
+section{padding:80px 0}
+.eyebrow{font:500 12px 'JetBrains Mono';color:var(--accent);letter-spacing:.14em;text-transform:uppercase}
+h2{font-size:clamp(28px,4vw,42px);margin:10px 0 40px;letter-spacing:-.02em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:28px;transition:.25s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-4px);border-color:rgba(94,234,212,.5)}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{font:500 12px 'JetBrains Mono';padding:5px 11px;border-radius:8px;background:var(--panel2);border:1px solid var(--line);color:#c4cbe0}
+.impact{margin-top:14px;font-size:14px;color:var(--accent)}
+.skillgroup h3{font-size:16px;color:var(--muted);font-weight:500;margin-bottom:6px}
+.bar{margin:12px 0}.bar div:first-child{display:flex;justify-content:space-between;font-size:14px;margin-bottom:6px}
+.bar .t{height:6px;background:var(--panel2);border-radius:6px;overflow:hidden}
+.bar .f{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:6px;width:0;transition:width 1.2s ease}
+.timeline{border-left:2px solid var(--line);padding-left:28px;margin-left:6px}
+.job{position:relative;margin-bottom:36px}
+.job:before{content:"";position:absolute;left:-37px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.job small{font-family:'JetBrains Mono';color:var(--muted)}
+.job ul{margin:10px 0 0 18px;color:var(--muted);font-size:15px}.job li{margin-bottom:6px}
+.contact{text-align:center}
+.contact .card{padding:56px 24px;background:linear-gradient(135deg,rgba(94,234,212,.08),rgba(129,140,248,.1))}
+.contact .cta{justify-content:center}
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:13px;position:relative;z-index:1}
+.reveal{opacity:0;transform:translateY(24px);transition:.8s}.reveal.in{opacity:1;transform:none}
+
+/* chat */
+#fab{position:fixed;right:24px;bottom:24px;z-index:50;display:flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;font:600 14px Inter;color:#07090d;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 10px 40px rgba(94,234,212,.35)}
+#chat{position:fixed;right:24px;bottom:90px;width:400px;max-width:calc(100vw - 32px);height:560px;max-height:calc(100vh - 120px);z-index:50;background:var(--panel);border:1px solid var(--line);border-radius:20px;display:none;flex-direction:column;box-shadow:0 30px 80px rgba(0,0,0,.6);overflow:hidden}
+#chat.open{display:flex}
+.ch{padding:16px 18px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;background:var(--panel2)}
+.ch b{font-family:'Space Grotesk'}.ch small{display:block;color:var(--muted);font-size:12px}
+.ch button{background:none;border:0;color:var(--muted);font-size:20px;cursor:pointer}
+#msgs{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:12px}
+.m{max-width:88%;padding:11px 15px;border-radius:14px;font-size:14px;line-height:1.55;white-space:pre-wrap}
+.m.bot{background:var(--panel2);border:1px solid var(--line);align-self:flex-start;border-bottom-left-radius:4px}
+.m.me{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#07090d;align-self:flex-end;border-bottom-right-radius:4px}
+.m .src{display:block;margin-top:8px;font:11px 'JetBrains Mono';color:var(--muted)}
+.sugg{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 10px}
+.sugg button{font:12px Inter;background:transparent;border:1px solid var(--line);color:var(--muted);padding:6px 11px;border-radius:999px;cursor:pointer}
+.sugg button:hover{color:var(--accent);border-color:var(--accent)}
+#f{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
+#q{flex:1;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:11px 16px;color:var(--text);font:14px Inter;outline:none}
+#q:focus{border-color:var(--accent)}
+#f button{border:0;border-radius:50%;width:42px;height:42px;cursor:pointer;background:var(--accent);color:#07090d;font-size:16px}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:100}
+.typed{color:var(--accent);font-family:'JetBrains Mono';font-size:15px;margin-top:18px;min-height:24px}
+.typed:after{content:"▍";animation:p 1s infinite}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:-20px 0 28px}
+.filters button{font:500 13px Inter;padding:7px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
+.filters button.on,.filters button:hover{color:#07090d;background:var(--accent);border-color:var(--accent)}
+.card.hide{display:none}
+.pipe{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;position:relative}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:22px;position:relative}
+.step:not(:last-child):after{content:"→";position:absolute;right:-13px;top:50%;transform:translateY(-50%);color:var(--accent);z-index:2;font-size:18px}
+.step i{font:500 12px 'JetBrains Mono';color:var(--accent);font-style:normal}
+.step h3{font-size:17px;margin:6px 0}.step p{font-size:13px;color:var(--muted)}
+.cert{display:flex;gap:14px;align-items:center}.cert .ic{font-size:30px}
+#burger{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:10px;width:40px;height:40px;font-size:18px;cursor:pointer}
+nav ul.show{display:flex!important;flex-direction:column;position:absolute;top:64px;left:0;right:0;background:var(--bg);padding:20px 24px;border-bottom:1px solid var(--line)}
+.m.bot .cp{display:block;margin-top:6px;font:11px Inter;color:var(--muted);cursor:pointer;background:none;border:0;padding:0}
+@media(max-width:900px){.pipe{grid-template-columns:1fr 1fr}.step:after{display:none}}
+@media(max-width:720px){#burger{display:block}nav ul{display:none}.stats{grid-template-columns:repeat(2,1fr)}.hero{padding-top:70px}}
+</style>
+</head>
+<body>
+
+<div id="prog"></div>
+<nav><div class="wrap">
+  <a href="#" class="logo">bhavana<span>.dev</span></a>
+  <ul id="menu"><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#how">How the AI works</a></li><li><a href="#contact">Contact</a></li></ul>
+  <div style="display:flex;gap:10px"><a class="btn" href="Bhavana_Krishnan_Resume.pdf" download="Bhavana_Krishnan_Resume.pdf">Resume ↓</a><button id="burger" onclick="document.getElementById('menu').classList.toggle('show')" aria-label="Menu">☰</button></div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <span class="tag"><i class="dot"></i> Open to new opportunities</span>
+  <h1>I build enterprise apps <br>in <span class="grad">Mendix</span> and teach them to think with <span class="grad">AI agents</span>.</h1>
+  <p>Mendix developer at Bonfiglioli, with 2 years of experience shipping low-code applications for global projects, plus hands-on work in AI agents, MCP, RAG and knowledge bases — deployed on Azure DevOps and Kubernetes, tested with Playwright and UiPath.</p>
+  <div class="typed" id="typed"></div>
+  <div class="cta">
+    <a class="btn primary" href="Bhavana_Krishnan_Resume.pdf" download="Bhavana_Krishnan_Resume.pdf">Download resume</a>
+    <a class="btn" href="#projects">View projects</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b data-n="2" data-s="+">0</b><span>Years in Mendix</span></div>
+    <div class="stat"><b data-n="2" data-s="">0</b><span>Mendix projects delivered</span></div>
+    <div class="stat"><b>CI/CD</b><span>Azure DevOps + K8s</span></div>
+    <div class="stat"><b>AI</b><span>Agents · MCP · RAG</span></div>
+  </div>
+</div></header>
+
+<section id="projects"><div class="wrap">
+  <div class="eyebrow">/ projects</div><h2>Selected work</h2>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="projectGrid"></div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="eyebrow">/ under the hood</div><h2>This portfolio answers questions with RAG</h2>
+  <div class="pipe">
+    <div class="step reveal"><i>01</i><h3>Knowledge base</h3><p>My profile, projects and experience are split into searchable chunks.</p></div>
+    <div class="step reveal"><i>02</i><h3>Retrieve</h3><p>Your question is scored against every chunk using TF-IDF ranking.</p></div>
+    <div class="step reveal"><i>03</i><h3>Ground</h3><p>Only the top matches are used as context — no made-up answers.</p></div>
+    <div class="step reveal"><i>04</i><h3>Answer + cite</h3><p>The reply shows its sources. Pluggable with an LLM via a serverless API.</p></div>
+  </div>
+  <p style="margin-top:22px;color:var(--muted);font-size:14px">Try it: open the chat and ask <em>“Does she know Kubernetes?”</em></p>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="eyebrow">/ skills</div><h2>What I work with</h2>
+  <div class="grid">
+    <div class="card skillgroup" id="bars"></div>
+    <div class="card" id="chipGroups"></div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <div class="eyebrow">/ experience</div><h2>Where I've been</h2>
+  <div class="timeline" id="timeline"></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="card reveal">
+    <div class="eyebrow">/ let's talk</div>
+    <h2 style="margin-bottom:14px">Let's build something together.</h2>
+    <p style="max-width:520px;margin:0 auto 28px">Hiring for a Mendix, low-code or AI-automation role? I'd love to hear about it.</p>
+    <div class="cta">
+      <a class="btn primary" id="mailBtn" href="#">✉ Email me</a>
+      <a class="btn" id="liBtn" href="#" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" id="ghBtn" href="#" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</div></section>
+
+<footer>© <span id="yr"></span> Bhavana Krishnan · Built with HTML, a sprinkle of RAG, and too much coffee.</footer>
+
+<button id="fab" onclick="toggleChat()">💬 Ask about Bhavana</button>
+<div id="chat">
+  <div class="ch"><div><b>Bhavana's AI Assistant</b><small>Answers from her profile knowledge base</small></div><button onclick="toggleChat()">×</button></div>
+  <div id="msgs"></div>
+  <div class="sugg" id="sugg"></div>
+  <form id="f"><input id="q" placeholder="Ask about skills, projects, availability…" autocomplete="off"><button>➤</button></form>
+</div>
+
+<script>
+/* =====================================================================
+   1. EDIT THIS: single source of truth. Site AND chat agent read from it.
+   ===================================================================== */
+const PROFILE = {
+  name: "Bhavana Krishnan",
+  title: "Mendix Developer & AI Agent Engineer",
+  email: "kbhavana367@gmail.com",
+  linkedin: "https://www.linkedin.com/in/bhavana-krishnan-b40b31281/",
+  github: "https://github.com/kbhavana367",
+  location: "Chennai, Tamil Nadu, India",
+  availability: "Open to new roles. Please contact her by email to discuss notice period and location preferences.",
+  llmEndpoint: "",
+  stats: { years: 2 },
+  skills: [
+    { name: "Mendix (low-code)", level: 88 },
+    { name: "AI Agents, MCP & RAG", level: 75 },
+    { name: "Azure DevOps & Kubernetes", level: 70 },
+    { name: "Test automation (Playwright, UiPath, Selenium)", level: 78 }
+  ],
+  skillGroups: {
+    "Low-code": ["Mendix Studio Pro", "Microflows", "Nanoflows", "Domain modelling", "REST integrations", "Mendix Rapid Developer (certified)"],
+    "AI": ["AI agents", "MCP servers", "RAG", "Knowledge bases", "Prompt engineering"],
+    "DevOps": ["Azure DevOps", "CI/CD pipelines", "Kubernetes", "Git"],
+    "Testing & RPA": ["Playwright", "UiPath", "Selenium", "Manual testing", "Automation testing"],
+    "Web": ["React JS", "Django", "Firebase", "HTML/CSS/JavaScript", "Python"]
+  },
+  experience: [
+    { role: "Mendix Developer", company: "Bonfiglioli India (Technology Space)", period: "2 years · Present",
+      points: [
+        "Build and maintain enterprise Mendix applications at Bonfiglioli, working on global projects from domain model to deployment.",
+        "Owned two Mendix projects end to end in a two-person team: Smart Sizer (inverter, gearbox and motor selection tool) and the Deviation Project, a tracking and approvals app for deviated products.",
+        "Represented the team at the Deviation Project go-live in Italy.",
+        "Received the Extra Mile Award for going above and beyond on project delivery.",
+        "Deploy applications through Azure DevOps pipelines to Kubernetes.",
+        "Built AI agents into both apps: creating deviation forms, analysing comments on historic deviations, and guiding users through Smart Sizer selections.",
+        "Automate UI regression testing with Playwright and UiPath."
+      ] },
+    { role: "B.E. Artificial Intelligence & Data Science", company: "Bannari Amman Institute of Technology", period: "2021 — 2025",
+      points: ["CGPA 8.31 (up to 7th semester).", "Won Best Performer (BIT Hack'22) and a prize at BIT Hack'23 hackathons; 2nd place in a paper presentation on Elderly Fall Detection."] }
+  ],
+  projects: [
+    { title: "Smart Sizer", tag: "Mendix · AI Agent · Product Configurator",
+      desc: "A product selection tool for a gearbox manufacturer. It guides users to choose an inverter, gearbox and motor, then combines them and shows the correct matching product. An AI agent guides users through the selection. I owned it end to end in a two-person Mendix team: requirements, design, development, testing and deployment.",
+      impact: "End-to-end ownership · AI-guided selection", link: "" },
+    { title: "Deviation Project", tag: "Mendix · AI Agent · Workflow · Global",
+      desc: "Mendix application built at Bonfiglioli for global use. I owned it end to end in a two-person Mendix team and represented the team at its go-live in Italy. The app tracks products that have deviated from standard and routes them through multiple approvals, with an AI agent that creates deviation forms and analyses comments on historic deviations.",
+      impact: "End-to-end ownership · Global go-live in Italy · Extra Mile Award", link: "" },
+    { title: "AI Agents inside Mendix Apps", tag: "AI Agents · Mendix",
+      desc: "Built AI agents into both production apps: in the Deviation app, an agent creates deviation forms and analyses comments on historic deviations; in Smart Sizer, an agent guides users through product selection.",
+      impact: "3 agent use cases: form creation, comment analysis, guided selection", link: "" },
+    { title: "Kubernetes CI/CD Pipeline", tag: "Azure DevOps · Kubernetes · Docker",
+      desc: "Pipeline that builds, packages and deploys applications to Kubernetes with environment promotion.",
+      impact: "Automated build, package and deploy", link: "" },
+    { title: "Automated Test Framework", tag: "Playwright · UiPath · Selenium",
+      desc: "End-to-end UI regression suites plus UiPath automations for repetitive processes.",
+      impact: "Playwright · UiPath · Selenium", link: "" },
+    { title: "Elderly Fall Detection System", tag: "IoT · Python",
+      desc: "Hardware + software system that detects falls and automatically alerts relatives. Won 2nd place in a paper presentation.",
+      impact: "Team of 3 · 3 months", link: "" },
+    { title: "Acadex — Academic Info App", tag: "React Native · Firebase",
+      desc: "Mobile app with academic information on colleges and universities; I was the backend developer. Prize winner at BIT Hack'23.",
+      impact: "Team of 5 · 3 months", link: "https://github.com/kbhavana367" },
+    { title: "Student Ranking Dashboard", tag: "Django · Python · JavaScript",
+      desc: "Full-stack dashboard ranking students by performance, built with Django and an HTML/CSS/JS frontend.",
+      impact: "Full-stack project", link: "" }
+  ],
+  faq: [
+    { q: "Why should we hire her?", a: "Bhavana combines 2 years of real Mendix delivery at Bonfiglioli with modern AI skills (agents, MCP, RAG), Azure DevOps/Kubernetes deployment and test automation (Playwright, UiPath, Selenium). She can own an app from model to deployment to testing." },
+    { q: "What are her strengths?", a: "Fast low-code delivery, comfort with DevOps, a strong testing mindset, and adding AI capabilities where they create real value. Hackathon winner with leadership aspirations toward technical lead roles." },
+    { q: "What is she looking for next?", a: "Roles growing from Mendix development into AI-enabled application development and technical leadership." },
+    { q: "Certifications", a: "Mendix Rapid Developer certified. Also: Infosys Springboard (Full Stack Developer Skills; Fundamentals of Software Testing) and Flipkart Grid 4.0 Software Development Challenge participant." },
+    { q: "Education", a: "B.E. in Artificial Intelligence & Data Science, Bannari Amman Institute of Technology, 2021-2025, CGPA 8.31 (up to 7th semester)." },
+    { q: "Awards and recognition", a: "Bhavana received the Extra Mile Award at Bonfiglioli and represented the team at the Deviation Project go-live in Italy. In college she won hackathon prizes (BIT Hack'22 best performer, BIT Hack'23) and 2nd place in a paper presentation." },
+    { q: "Has she worked on global or international projects? Travel?", a: "Yes. She works on global projects at Bonfiglioli and travelled to Italy to represent the team at the Deviation Project go-live. She is open to travel." },
+    { q: "What is Smart Sizer?", a: "Smart Sizer is a Mendix application at Bonfiglioli, a gearbox manufacturer, which Bhavana owned end to end. It helps users select an inverter, gearbox and motor, combines them, and shows the proper matching product." },
+    { q: "What is the Deviation Project?", a: "The Deviation app at Bonfiglioli helps users track products that have deviated and manage the many approvals involved. It includes an AI agent that creates a deviation form and analyses comments on historic deviations. Bhavana owned it end to end and represented the team at its go-live in Italy." },
+    { q: "What AI agent experience does she have?", a: "She has built AI agents into production Mendix apps: in the Deviation app, an agent creates deviation forms and analyses comments on historic deviations; in Smart Sizer, an agent guides users through selecting an inverter, gearbox and motor. She also knows MCP, RAG and knowledge bases." },
+    { q: "Which Mendix projects has she worked on?", a: "At Bonfiglioli she has worked on two Mendix projects: Smart Sizer, a selection tool that helps users choose an inverter, gearbox and motor, combine them and see the right matching product, and the Deviation Project. She owned both end to end as part of a two-person Mendix team, and represented the team at the Deviation Project go-live in Italy." },
+    { q: "Where does she work?", a: "She works at Bonfiglioli India (Bonfiglioli Technology Space) in Chennai as a Mendix Developer, with about 2 years of experience." },
+    { q: "Languages", a: "English (fluent), Tamil, plus French and German/Spanish at various levels." }
+  ]
+};
+
+/* =====================================================================
+   2. Render site from PROFILE
+   ===================================================================== */
+const $ = s => document.querySelector(s);
+$('#yr').textContent = new Date().getFullYear();
+const subj = encodeURIComponent('Opportunity for you - from your portfolio');
+$('#mailBtn').href = 'mailto:' + PROFILE.email + '?subject=' + subj;
+$('#mailBtn').onclick = () => { // if no mail app opens, fall back to Gmail in a new tab
+  let left = false; const m = () => left = true;
+  addEventListener('blur', m, { once: true });
+  setTimeout(() => { if (!left && !document.hidden) window.open('https://mail.google.com/mail/?view=cm&fs=1&to=' + PROFILE.email + '&su=' + subj, '_blank', 'noopener'); }, 900);
+};
+$('#liBtn').href = PROFILE.linkedin; $('#ghBtn').href = PROFILE.github;
+$('#liBtn').target = $('#ghBtn').target = '_blank';
+
+const cats = ['All', 'Mendix', 'AI', 'DevOps', 'Testing'];
+const catOf = p => { const t = (p.tag + p.title).toLowerCase(); const c = ['All']; if (t.includes('mendix')) c.push('Mendix'); if (/ai|rag|mcp|agent/.test(t)) c.push('AI'); if (/devops|kubernetes|docker/.test(t)) c.push('DevOps'); if (/playwright|uipath|test/.test(t)) c.push('Testing'); return c.join(','); };
+$('#filters').innerHTML = cats.map((c, i) => `<button class="${i ? '' : 'on'}" data-c="${c}">${c}</button>`).join('');
+$('#filters').onclick = e => { const c = e.target.dataset.c; if (!c) return;
+  document.querySelectorAll('#filters button').forEach(b => b.classList.toggle('on', b === e.target));
+  document.querySelectorAll('#projectGrid .card').forEach(card => card.classList.toggle('hide', !card.dataset.cats.split(',').includes(c))); };
+$('#projectGrid').innerHTML = PROFILE.projects.map(p => `
+  <div class="card reveal" data-cats="${catOf(p)}">
+    <div class="chips" style="margin:0 0 14px">${p.tag.split('·').map(t => `<span class="chip">${t.trim()}</span>`).join('')}</div>
+    <h3>${p.title}</h3><p>${p.desc}</p><div class="impact">↗ ${p.impact}</div>
+    ${p.link ? `<a class="btn" style="margin-top:16px" href="${p.link}" target="_blank" rel="noopener">View project</a>` : ''}
+  </div>`).join('');
+
+$('#bars').innerHTML = '<h3>Proficiency</h3>' + PROFILE.skills.map(s =>
+  `<div class="bar"><div><span>${s.name}</span><span>${s.level}%</span></div><div class="t"><div class="f" data-w="${s.level}"></div></div></div>`).join('');
+
+$('#chipGroups').innerHTML = Object.entries(PROFILE.skillGroups).map(([g, items]) =>
+  `<div class="skillgroup" style="margin-bottom:16px"><h3>${g}</h3><div class="chips" style="margin-top:6px">${items.map(i => `<span class="chip">${i}</span>`).join('')}</div></div>`).join('');
+
+$('#timeline').innerHTML = PROFILE.experience.map(j => `
+  <div class="job reveal"><small>${j.period}</small><h3>${j.role} · ${j.company}</h3>
+  <ul>${j.points.map(p => `<li>${p}</li>`).join('')}</ul></div>`).join('');
+
+/* scroll effects */
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); e.target.querySelectorAll?.('.f').forEach(f => f.style.width = f.dataset.w + '%'); }
+}), { threshold: .15 });
+document.querySelectorAll('.reveal,#bars').forEach(el => io.observe(el));
+document.querySelectorAll('[data-n]').forEach(el => {
+  const n = +el.dataset.n; let i = 0;
+  const t = setInterval(() => { el.textContent = ++i + (i >= n ? el.dataset.s : ''); if (i >= n) clearInterval(t); }, 200);
+});
+
+/* =====================================================================
+   3. Chat agent: in-browser RAG (chunk → TF-IDF retrieve → answer)
+      Optional: forwards retrieved context to your own LLM endpoint.
+   ===================================================================== */
+const chunks = [];
+chunks.push({ t: 'About', x: `${PROFILE.name} is a ${PROFILE.title} with ${PROFILE.stats.years} years of experience. Based in ${PROFILE.location}.` });
+chunks.push({ t: 'Availability', x: `Availability and notice period: ${PROFILE.availability}` });
+chunks.push({ t: 'Contact', x: `Contact email: ${PROFILE.email}. LinkedIn: ${PROFILE.linkedin}. GitHub: ${PROFILE.github}. The resume can be downloaded with the Resume button.` });
+PROFILE.skills.forEach(s => chunks.push({ t: 'Skills', x: `${s.name}: proficiency ${s.level} percent.` }));
+Object.entries(PROFILE.skillGroups).forEach(([g, i]) => chunks.push({ t: 'Skills', x: `${g} skills and tools: ${i.join(', ')}.` }));
+PROFILE.experience.forEach(j => chunks.push({ t: 'Experience', x: `${j.role} at ${j.company} (${j.period}). ${j.points.join(' ')}` }));
+PROFILE.projects.forEach(p => chunks.push({ t: 'Project: ' + p.title, x: `${p.title} (${p.tag}). ${p.desc} Impact: ${p.impact}` }));
+PROFILE.faq.forEach(f => chunks.push({ t: 'FAQ', x: `${f.q} ${f.a}`, a: f.a }));
+
+const STOP = new Set('a an the is are was were of to in on for and or with do does did you your he his him about what which who how can tell me my i it this that be has have any at as by from'.split(' '));
+const tok = s => s.toLowerCase().replace(/[^a-z0-9+#. ]/g, ' ').split(/\s+/).filter(w => w && !STOP.has(w)).map(w => w.replace(/s$/, ''));
+const df = {};
+chunks.forEach(c => { c.w = tok(c.t + ' ' + c.x); new Set(c.w).forEach(w => df[w] = (df[w] || 0) + 1); });
+function retrieve(q, k = 3) {
+  const qw = tok(q);
+  return chunks.map(c => {
+    let s = 0; qw.forEach(w => { const tf = c.w.filter(x => x === w).length; if (tf) s += (1 + Math.log(tf)) * Math.log(1 + chunks.length / df[w]); });
+    return { c, s };
+  }).filter(r => r.s > 0).sort((a, b) => b.s - a.s).slice(0, k);
+}
+async function answer(q) {
+  const hits = retrieve(q);
+  if (PROFILE.llmEndpoint) {
+    try {
+      const r = await fetch(PROFILE.llmEndpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ question: q, context: hits.map(h => h.c.x), name: PROFILE.name }) });
+      const j = await r.json(); if (j.answer) return { text: j.answer, src: hits.map(h => h.c.t) };
+    } catch (e) { /* fall through to local */ }
+  }
+  if (/^(hi|hello|hey)\b/i.test(q)) return { text: `Hi! I'm ${PROFILE.name.split(' ')[0]}'s assistant. Ask me about her skills, projects, experience or availability.` };
+  if (!hits.length) return { text: `I don't have that in Bhavana's profile yet. You can email her at ${PROFILE.email} — or ask about her Mendix work, AI/RAG/MCP experience, DevOps or testing skills.` };
+  const faq = hits.find(h => h.c.a && h.s > 1.5);
+  if (faq) return { text: faq.c.a, src: [faq.c.t] };
+  const text = hits.slice(0, 2).map(h => h.c.x).join('\n\n');
+  return { text, src: hits.map(h => h.c.t) };
+}
+
+const msgs = $('#msgs');
+function add(text, who, src, stream) {
+  const d = document.createElement('div'); d.className = 'm ' + who;
+  const tx = document.createElement('span'); d.appendChild(tx); msgs.appendChild(d);
+  const finish = () => {
+    if (src && src.length) { const s = document.createElement('span'); s.className = 'src'; s.textContent = 'Sources: ' + [...new Set(src)].join(' · '); d.appendChild(s); }
+    msgs.scrollTop = msgs.scrollHeight;
+  };
+  if (stream) { const w = text.split(/(\s+)/); let i = 0;
+    const t = setInterval(() => { tx.textContent += w[i++] || ''; msgs.scrollTop = msgs.scrollHeight; if (i >= w.length) { clearInterval(t); finish(); } }, 18);
+  } else { tx.textContent = text; finish(); }
+  return d;
+}
+async function ask(q) {
+  if (!q.trim()) return; add(q, 'me'); const t = add('Thinking…', 'bot');
+  const r = await answer(q); await new Promise(r => setTimeout(r, 450));
+  t.remove(); add(r.text, 'bot', r.src, true);
+}
+/* typed hero line */
+(() => { const lines = ['> Mendix developer · 2 yrs', '> builds AI agents, MCP & RAG', '> ships on Azure DevOps + Kubernetes', '> tests with Playwright & UiPath']; let l = 0, c = 0, del = false; const el = $('#typed');
+  (function tick() { const s = lines[l]; el.textContent = s.slice(0, c); if (!del && c++ === s.length) { del = true; return setTimeout(tick, 1400); } if (del && --c < 0) { del = false; c = 0; l = (l + 1) % lines.length; } setTimeout(tick, del ? 25 : 55); })(); })();
+addEventListener('scroll', () => { $('#prog').style.width = (scrollY / (document.documentElement.scrollHeight - innerHeight) * 100) + '%'; });
+document.querySelectorAll('#menu a').forEach(a => a.onclick = () => $('#menu').classList.remove('show'));
+$('#f').onsubmit = e => { e.preventDefault(); const v = $('#q').value; $('#q').value = ''; ask(v); };
+['What is her Mendix experience?', 'Tell me about AI / RAG work', 'Does she know Kubernetes?', 'Why should we hire her?', 'Is she available?'].forEach(s => {
+  const b = document.createElement('button'); b.textContent = s; b.onclick = () => ask(s); $('#sugg').appendChild(b);
+});
+add(`Hi! I'm ${PROFILE.name.split(' ')[0]}'s AI assistant. Ask me anything a recruiter would want to know.`, 'bot');
+function toggleChat() { $('#chat').classList.toggle('open'); }
+function openChat() { $('#chat').classList.add('open'); $('#q').focus(); }
+</script>
+</body>
+</html>
